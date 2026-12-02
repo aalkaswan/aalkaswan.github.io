@@ -97,8 +97,8 @@ bookToc: false
         <td style="padding: 0.5rem 0; vertical-align: top;">Public defence</td>
       </tr>
       <tr>
-        <td style="padding: 0.5rem 2rem 0.5rem 0; color: var(--gray-500, #888); font-size: 0.9rem; white-space: nowrap; vertical-align: top;">18:30</td>
-        <td style="padding: 0.5rem 0; vertical-align: top;">Reception</td>
+        <td style="padding: 0.5rem 2rem 0.5rem 0; color: var(--gray-500, #888); font-size: 0.9rem; white-space: nowrap; vertical-align: top;">19:15</td>
+        <td style="padding: 0.5rem 0; vertical-align: top;">Reception at The Hangout</td>
       </tr>
     </table>
   </div>
